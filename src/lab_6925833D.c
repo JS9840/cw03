@@ -22,6 +22,10 @@ int compare_files(  FILE *file_1, FILE *file_2,
             line_1[0] = '\0';
             return 1;
         }
+        if (res2 == NULL) {
+            line_2[0] = '\0';
+            return 1;
+        }
 
         if (strcmp(line_1, line_2) != 0) {
             return 1;
